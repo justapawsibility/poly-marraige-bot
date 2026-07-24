@@ -1,0 +1,12 @@
+[Unit]
+Description=poly-marriage
+After=network-online.target
+Wants=network-online.target
+
+[Service]
+ExecStart=/media/RAID1/scripts/poly-marriage/bin/python /media/RAID1/scripts/poly-marriage/main.py
+Restart=on-failure
+RestartSec=10
+
+[Install]
+WantedBy=default.target

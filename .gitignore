@@ -1,0 +1,17 @@
+.env
+*.db
+*.db.*
+__pycache__/
+*.png
+
+# venv lives at the project root here, not .venv/ (see CLAUDE.md)
+bin/
+lib/
+lib64
+include/
+pyvenv.cfg
+
+.claude/settings.local.json
+
+# stale duplicate archive of old source, predates git tracking
+polybot.zip
